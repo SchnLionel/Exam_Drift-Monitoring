@@ -1,0 +1,7 @@
+evidently==0.7.21
+pandas
+scikit-learn
+requests
+numpy
+jinja2
+openpyxl
